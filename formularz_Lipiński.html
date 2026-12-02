@@ -1,41 +1,127 @@
-<!DOCTYPE html> 
-<html lang="pl-PL"> 
-<html> 
-  <head> 
-   <meta charset="utf-8"> 
-   <title> ZADANIE FORMULARZ      </title> 
-  </head> 
-<body bgcolor="#87CEFA"> 
-<center><h1> Formularz o.................zaproponowany przez nauczyciela</h1></center> 
-<form enctype="text/plain" action="mailto:mkryniew@wp.pl" subject="formularz_dane" method="Post"> 
-<TABLE> 
- <TR height="100"> 
-<TD width="500"> 
-<b>Imię</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp 
-&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<input name="imie" size="22"> 
-<br><br> 
-<b>Drugieimię</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp 
-&nbsp&nbsp&nbsp&nbsp<input name="drugie" size="22"> 
-<br><br> 
-<b>Nazwisko</b>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp<input 
-name="nazwisko" size="22"> 
-<br><br> 
-<b>Pseudonimartystyczny</b>&nbsp&nbsp<input name="login" size="22"><nobr><br> 
-</TD> 
-<TD width="300" >komórka2 </TD> 
-<TD width="500">komórka3  </TD> 
-</TR> 
- <TR height="200"> 
-<TD>jeden</TD> 
-<TD> A                    </TD> 
-<TD> pierwszy             </TD> 
-</TR> 
- <TR height="400"> 
-<TD>dwa </TD> 
-<TD> B                    </TD> 
-<TD> drugi                </TD> 
-</TR> 
-</TABLE> 
-</form> 
-</body> 
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Ankieta społeczeństwa</title>
+</head>
+
+<body bgcolor="#87CEFA">
+
+<center>
+<h1>ANKIETA SPOŁECZEŃSTWA</h1>
+</center>
+
+<form enctype="text/plain"
+action="mailto:mkryniew@wp.pl"
+method="post">
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<b>Imię i nazwisko:</b>
+<input name="imie_nazwisko" size="25">
+<br><br>
+
+<b>E-mail:</b>
+<input name="email" size="25">
+<br><br>
+
+1. Ile godzin spędzasz
+przed komputerem?
+<br>
+<input type="checkbox" name="godziny" value="0-3h"> 0-3h
+<br>
+<input type="checkbox" name="godziny" value="3-6h"> 3-6h
+<br>
+<input type="checkbox" name="godziny" value="6-12h"> 6-12h
+<br><br>
+
+2. Do czego najczęściej
+wykorzystujesz komputer
+lub telefon?
+<br>
+<input type="checkbox" name="zastosowanie" value="nauka"> NAUKA
+<br>
+<input type="checkbox" name="zastosowanie" value="granie"> GRANIE
+<br>
+<input type="checkbox" name="zastosowanie" value="inne"> INNE
+<br><br>
+
+3. Jaki jest Twój ulubiony
+aktor?
+<br>
+<input name="aktor" size="25">
+<br><br>
+
+4. Czy uważasz, że dzieci powinny
+mieć ograniczony dostęp do internetu?
+<br>
+<input type="radio" name="internet" value="tak"> TAK
+<br>
+<input type="radio" name="internet" value="nie"> NIE
+
+</td>
+
+<td width="50%" valign="top">
+
+5. Czy korzystasz z technologii
+podczas nauki?
+<br>
+<input type="radio" name="technologia" value="tak"> TAK
+<br>
+<input type="radio" name="technologia" value="nie"> NIE
+<br><br>
+
+6. Czy używasz telefonu
+codziennie?
+<br>
+<input type="radio" name="telefon" value="tak"> TAK
+<br>
+<input type="radio" name="telefon" value="nie"> NIE
+<br><br>
+
+7. Czy uważasz, że internet ułatwia
+codzienne życie?
+<br>
+<input type="radio" name="zycie" value="tak"> TAK
+<br>
+<input type="radio" name="zycie" value="nie"> NIE
+<br><br>
+
+8. Czy potrafisz samodzielnie
+rozwiązać problemy z
+komputerem?
+<br>
+<input type="radio" name="problemy" value="tak"> TAK
+<br>
+<input type="radio" name="problemy" value="nie"> NIE
+<br><br>
+
+9. Czy zdarzyło Ci się coś
+zobaczyć w internecie,
+co Cię zaniepokoiło?
+<br>
+<input type="radio" name="zdarzenie" value="tak"> TAK
+<br>
+<input type="radio" name="zdarzenie" value="nie"> NIE
+
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+<br><br>
+<input type="submit" value="SUBMIT">
+&nbsp;&nbsp;&nbsp;&nbsp;
+<input type="reset" value="RESET">
+</td>
+</tr>
+
+</table>
+
+</form>
+
+</body>
 </html>
